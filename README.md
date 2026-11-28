@@ -1,5 +1,7 @@
 # Atomic Commits
 
+https://varsity-connect-vc-2026.spaincentral.cloudapp.azure.com/
+
 Open Payments prototype for an offline payer and an online merchant. The Flutter app registers independent users, links Test Wallet addresses through provider consent, generates TOTP payment codes locally, and submits merchant redemptions to the backend.
 
 The complete live two-user flow is not yet verified. See the [sprint tracker](docs/SPRINT_TRACKER.md) for results and blockers, and the [demo runbook](docs/DEMO_RUNBOOK.md) for configuration and recording steps.
